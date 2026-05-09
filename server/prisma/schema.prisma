@@ -1,0 +1,4 @@
+datasource db {
+  provider = "postgresql"
+  url      = "postgresql://neondb_owner:npg_Gh5bSJ4CnHZx@ep-icy-morning-aqvf3v26.c-8.us-east-1.aws.neon.tech/neondb?sslmode=require"
+}
